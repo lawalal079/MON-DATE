@@ -1,0 +1,30 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+
+# Environment files (keep example only)
+.env
+.env.*
+!.env.local.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# Sensitive local docs (do not commit)
+/privy\ embeded.md
+/mon\ app\ id.md
+
+# Misc
+*.local

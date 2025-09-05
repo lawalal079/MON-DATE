@@ -1,0 +1,62 @@
+{
+  "users": {
+    "user-mb68pm12": {
+      "id": "user-mb68pm12",
+      "email": "user-mb68pm12@example.com",
+      "name": "User user-mb68pm12",
+      "avatar": null
+    },
+    "user-68yteaks": {
+      "id": "user-68yteaks",
+      "email": "user-68yteaks@example.com",
+      "name": "User user-68yteaks",
+      "avatar": null
+    }
+  },
+  "profiles": {
+    "u1": {
+      "id": "u1",
+      "name": "Ava",
+      "age": 26,
+      "bio": "Coffee and cat lover",
+      "interests": [
+        "coffee",
+        "cats",
+        "hiking"
+      ],
+      "avatar": "/default-avatar.svg",
+      "userId": "u1",
+      "createdAt": 1756770758154
+    },
+    "u2": {
+      "id": "u2",
+      "name": "Mia",
+      "age": 29,
+      "bio": "Tech enthusiast",
+      "interests": [
+        "coding",
+        "gaming",
+        "travel"
+      ],
+      "avatar": "/default-avatar.svg",
+      "userId": "u2",
+      "createdAt": 1756770758154
+    },
+    "u3": {
+      "id": "u3",
+      "name": "Leo",
+      "age": 31,
+      "bio": "Foodie explorer",
+      "interests": [
+        "cooking",
+        "travel",
+        "art"
+      ],
+      "avatar": "/default-avatar.svg",
+      "userId": "u3",
+      "createdAt": 1756770758154
+    }
+  },
+  "likes": [],
+  "chats": []
+}
